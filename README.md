@@ -23,7 +23,8 @@ A retro-terminal puzzle adventure built in C++. Navigate fog, smash walls, unloc
 - Inventory is saved in `save_<player>.txt`.
 - Background thread logs activity in `autosave.log`.
 
-  LostMaze/
+ ```
+LostMaze/
 ├── level1.cpp          # Level 1 logic — basic fog, boosters, treasure
 ├── level2.cpp          # Level 2 logic — life-based wall breaking, boosters, gate
 ├── level3.cpp          # Level 3 logic — hammer walls, fog, gate unlock, leaderboard
@@ -38,6 +39,9 @@ A retro-terminal puzzle adventure built in C++. Navigate fog, smash walls, unloc
 ├── save_<player>.txt   # Inventory autosave after each level
 ├── autosave.log        # Background thread log (every 10 seconds)
 └── README.md           # Project overview and documentation
+```
+
+
 
 ---
 
@@ -67,20 +71,25 @@ A retro-terminal puzzle adventure built in C++. Navigate fog, smash walls, unloc
 1. Compile with C++11 or higher:
    ```bash
    g++ dashboard.cpp level1.cpp level2.cpp level3.cpp globals.cpp -o LostMaze -std=c++11
-Run the Game:
-  ./LostMaze
-👤 Developer Profile
-Name: Akanksha Singh Alias: Black (Creative Identity) Degree: B.Tech in Computer Science & Engineering (Data Science) University: Dr. A.P.J. Abdul Kalam Technical University, Lucknow Role: Project Head, Lead Developer, Game Designer, Documentation Architect
+   ```
 
-👥 Credits
-Project Head & Lead Developer: Akanksha Singh 
-Maze Mechanics: Cinematic Puzzle Engine
-ASCII UI Style: Retro Terminal
-Level Architecture: Akanksha Singh
-HUD & Dashboard: Akanksha Singh
-Leaderboard Logic: Akanksha Singh
-Documentation & Polish: Akanksha Singh
-Special Thanks: Copilot 
+2. Run the game:
+   ```bash
+   ./LostMaze
+   ```
+
+### 👤 Developer Profile
+**Name:** Akanksha Singh  
+**Degree:** B.Tech (CSE - Data Science)  
+**Roles:** Project Head, Lead Developer, Game Designer, Documentation Architect
+
+### 👥 Credits
+- Project Head & Lead Developer: Akanksha Singh  
+- Maze Mechanics: Cinematic Puzzle Engine  
+- ASCII UI Style: Retro Terminal  
+- Leaderboard Logic: Akanksha Singh  
+- Documentation: Akanksha Singh  
+- Special Thanks: Copilot  
 
 📌 Notes
 
